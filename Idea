@@ -1,0 +1,102 @@
+{
+  "name": "Habit",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Name"
+    },
+    "habit_type": {
+      "type": "string",
+      "enum": [
+        "binary",
+        "measurable"
+      ],
+      "title": "Habit Type",
+      "default": "binary"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "focus",
+        "money",
+        "creative",
+        "life"
+      ],
+      "title": "Mode"
+    },
+    "frequency_type": {
+      "type": "string",
+      "enum": [
+        "daily",
+        "weekly_x",
+        "specific_days",
+        "flexible"
+      ],
+      "title": "Frequency",
+      "default": "daily"
+    },
+    "frequency_count": {
+      "type": "number",
+      "title": "Times per Week"
+    },
+    "specific_days": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Specific Days"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "title": "Target Duration (min)"
+    },
+    "linked_trait_id": {
+      "type": "string",
+      "title": "Linked Trait"
+    },
+    "linked_goal_id": {
+      "type": "string",
+      "title": "Linked Goal"
+    },
+    "check_ins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "minutes": {
+            "type": "number"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      },
+      "title": "Check-ins"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "paused",
+        "archived"
+      ],
+      "title": "Status",
+      "default": "active"
+    },
+    "strict_mode": {
+      "type": "boolean",
+      "title": "Strict Mode",
+      "default": false
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Transaction",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "Title"
+    },
+    "amount": {
+      "type": "number",
+      "title": "Amount"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "income",
+        "expense"
+      ],
+      "title": "Type"
+    },
+    "category": {
+      "type": "string",
+      "title": "Category"
+    },
+    "emotional_tag": {
+      "type": "string",
+      "enum": [
+        "planned",
+        "investment",
+        "stress-driven",
+        "impulsive",
+        "neutral"
+      ],
+      "title": "Emotional Tag"
+    },
+    "is_recurring": {
+      "type": "boolean",
+      "title": "Recurring",
+      "default": false
+    },
+    "date": {
+      "type": "string",
+      "title": "Date"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Notes"
+    }
+  },
+  "required": [
+    "title",
+    "amount",
+    "type"
+  ]
+}

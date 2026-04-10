@@ -1,0 +1,111 @@
+{
+  "name": "Task",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "title": "Title"
+    },
+    "description": {
+      "type": "string",
+      "title": "Description"
+    },
+    "task_type": {
+      "type": "string",
+      "enum": [
+        "regular",
+        "quick"
+      ],
+      "title": "Task Type",
+      "default": "regular"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "focus",
+        "money",
+        "creative",
+        "life"
+      ],
+      "title": "Mode"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "Priority",
+      "default": "medium"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "suggested",
+        "active",
+        "completed",
+        "deferred"
+      ],
+      "title": "Status",
+      "default": "active"
+    },
+    "deadline_type": {
+      "type": "string",
+      "enum": [
+        "none",
+        "soft",
+        "hard"
+      ],
+      "title": "Deadline Type",
+      "default": "none"
+    },
+    "deadline_date": {
+      "type": "string",
+      "title": "Deadline Date"
+    },
+    "scheduled_date": {
+      "type": "string",
+      "title": "Scheduled Date"
+    },
+    "energy_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "Energy Level"
+    },
+    "time_of_day": {
+      "type": "string",
+      "enum": [
+        "morning",
+        "afternoon",
+        "evening",
+        "anytime"
+      ],
+      "title": "Best Time"
+    },
+    "estimated_minutes": {
+      "type": "number",
+      "title": "Estimated Minutes"
+    },
+    "linked_goal_id": {
+      "type": "string",
+      "title": "Linked Goal"
+    },
+    "linked_project_id": {
+      "type": "string",
+      "title": "Linked Project"
+    },
+    "completed_date": {
+      "type": "string",
+      "title": "Completed Date"
+    }
+  },
+  "required": [
+    "title",
+    "mode"
+  ]
+}

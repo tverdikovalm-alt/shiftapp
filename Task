@@ -1,0 +1,58 @@
+{
+  "name": "JournalEntry",
+  "type": "object",
+  "properties": {
+    "date": {
+      "type": "string",
+      "title": "Date"
+    },
+    "mood": {
+      "type": "number",
+      "title": "Mood (1-10)"
+    },
+    "energy": {
+      "type": "number",
+      "title": "Energy (1-10)"
+    },
+    "free_text": {
+      "type": "string",
+      "title": "Free Write"
+    },
+    "what_did_i_do": {
+      "type": "string",
+      "title": "What did I do?"
+    },
+    "proud_of": {
+      "type": "string",
+      "title": "What am I proud of?"
+    },
+    "what_was_hard": {
+      "type": "string",
+      "title": "What felt difficult?"
+    },
+    "energy_sources": {
+      "type": "string",
+      "title": "What gave / drained energy?"
+    },
+    "current_mode": {
+      "type": "string",
+      "enum": [
+        "focus",
+        "money",
+        "creative",
+        "life"
+      ],
+      "title": "Mode"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Tags"
+    }
+  },
+  "required": [
+    "date"
+  ]
+}

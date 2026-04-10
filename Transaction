@@ -1,0 +1,52 @@
+{
+  "name": "IdentityTrait",
+  "type": "object",
+  "properties": {
+    "trait": {
+      "type": "string",
+      "title": "Trait"
+    },
+    "description": {
+      "type": "string",
+      "title": "Description"
+    },
+    "behavioral_indicators": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "frequency_target": {
+            "type": "string"
+          },
+          "current_count": {
+            "type": "number"
+          }
+        }
+      },
+      "title": "Behavioral Indicators"
+    },
+    "alignment_score": {
+      "type": "number",
+      "title": "Alignment Score",
+      "default": 0
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "financial",
+        "creative",
+        "discipline",
+        "social",
+        "health",
+        "mindset"
+      ],
+      "title": "Category"
+    }
+  },
+  "required": [
+    "trait"
+  ]
+}

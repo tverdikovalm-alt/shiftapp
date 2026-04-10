@@ -1,0 +1,69 @@
+{
+  "name": "Idea",
+  "type": "object",
+  "properties": {
+    "content": {
+      "type": "string",
+      "title": "Content"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "idea",
+        "concept",
+        "project_seed",
+        "content_format",
+        "fragment"
+      ],
+      "title": "Type",
+      "default": "idea"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Tags"
+    },
+    "mood": {
+      "type": "string",
+      "enum": [
+        "excited",
+        "calm",
+        "frustrated",
+        "inspired",
+        "neutral"
+      ],
+      "title": "Mood"
+    },
+    "possible_applications": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Possible Applications"
+    },
+    "linked_project_id": {
+      "type": "string",
+      "title": "Linked Project"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "raw",
+        "structured",
+        "developing",
+        "archived"
+      ],
+      "title": "Status",
+      "default": "raw"
+    },
+    "image_url": {
+      "type": "string",
+      "title": "Image Reference"
+    }
+  },
+  "required": [
+    "content"
+  ]
+}

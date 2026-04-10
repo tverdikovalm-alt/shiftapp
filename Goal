@@ -1,0 +1,64 @@
+{
+  "name": "DailyState",
+  "type": "object",
+  "properties": {
+    "date": {
+      "type": "string",
+      "title": "Date"
+    },
+    "current_mode": {
+      "type": "string",
+      "enum": [
+        "focus",
+        "money",
+        "creative",
+        "life"
+      ],
+      "title": "Current Mode"
+    },
+    "energy_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "Energy Level"
+    },
+    "mode_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string"
+          },
+          "started_at": {
+            "type": "string"
+          },
+          "duration_minutes": {
+            "type": "number"
+          }
+        }
+      },
+      "title": "Mode History"
+    },
+    "tasks_completed": {
+      "type": "number",
+      "title": "Tasks Completed",
+      "default": 0
+    },
+    "ideas_captured": {
+      "type": "number",
+      "title": "Ideas Captured",
+      "default": 0
+    },
+    "notes": {
+      "type": "string",
+      "title": "Notes"
+    }
+  },
+  "required": [
+    "date"
+  ]
+}

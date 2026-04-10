@@ -1,0 +1,128 @@
+{
+  "name": "Goal",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Name"
+    },
+    "goal_type": {
+      "type": "string",
+      "enum": [
+        "outcome",
+        "process"
+      ],
+      "title": "Goal Type"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "core",
+        "secondary",
+        "optional"
+      ],
+      "title": "Priority",
+      "default": "secondary"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "focus",
+        "money",
+        "creative",
+        "life"
+      ],
+      "title": "Mode"
+    },
+    "deadline_type": {
+      "type": "string",
+      "enum": [
+        "fixed",
+        "rolling",
+        "open"
+      ],
+      "title": "Deadline Type",
+      "default": "open"
+    },
+    "deadline_date": {
+      "type": "string",
+      "title": "Deadline Date"
+    },
+    "rolling_days": {
+      "type": "number",
+      "title": "Rolling Days"
+    },
+    "frequency_type": {
+      "type": "string",
+      "enum": [
+        "daily",
+        "weekly_x",
+        "specific_days",
+        "flexible",
+        "one_time"
+      ],
+      "title": "Frequency"
+    },
+    "frequency_count": {
+      "type": "number",
+      "title": "Times per Period"
+    },
+    "specific_days": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Specific Days"
+    },
+    "duration_type": {
+      "type": "string",
+      "enum": [
+        "fixed",
+        "minimum",
+        "none"
+      ],
+      "title": "Duration Type",
+      "default": "none"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "title": "Duration (minutes)"
+    },
+    "linked_trait_id": {
+      "type": "string",
+      "title": "Linked Identity Trait"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "paused",
+        "completed",
+        "abandoned"
+      ],
+      "title": "Status",
+      "default": "active"
+    },
+    "completion_rate": {
+      "type": "number",
+      "title": "Completion Rate",
+      "default": 0
+    },
+    "micro_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "title": "Micro Actions"
+    },
+    "notes": {
+      "type": "string",
+      "title": "Notes"
+    }
+  },
+  "required": [
+    "name",
+    "goal_type",
+    "priority"
+  ]
+}
